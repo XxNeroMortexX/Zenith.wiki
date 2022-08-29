@@ -7,12 +7,10 @@ Thanks for Using NeroMorte Macro Zenith
 * **Discord:** NeroMorte#8786
 * **Created for SERVER:** [PEQ] The Grand Creation - Omens of War
 
-
-Zenith is a Multi Class MQ2 Macro for EverQuest, was Inspired by Original "Genbot", I have re-wrote all Subrountines with new updated MQ2 Base Code.
-
 -------
 
 <p align="center">
+    <a href="#what-is-zenith">What is Zenith?</a> &bull;
     <a href="#to-call-out-specific-bots">Call Specific Bots</a> &bull;
     <a href="#movement-commands">Bot Movement</a> &bull;
     <a href="#attack-commands">Bot Attack</a> &bull;
@@ -27,6 +25,10 @@ Zenith is a Multi Class MQ2 Macro for EverQuest, was Inspired by Original "Genbo
 </p>
 
 -------
+
+# What is Zenith?
+
+Zenith is a Multi Class MQ2 Macro for EverQuest, was Inspired by Original "Genbot", I have re-wrote all Subrountines with new updated MQ2 Base Code.
 
 # To Call out Specific Bots:
 
