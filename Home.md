@@ -33,9 +33,10 @@ Zenith is a Multi Class MQ2 Macro for EverQuest, was Inspired by Original "Genbo
 ```
 Genbot History:
 
-Genbot was released by GrimJack sometime in early 2003 and eventually became one of the more popular bot macros. Genbot was originally
-designed as a core set of scripts to handle all of the non class specific functions needed in a bot while providing a means to
-easily "plug in" any extra code needed for a specific character.
+Genbot was released by GrimJack sometime in early 2003 and eventually became one of the more popular
+bot macros. Genbot was originally designed as a core set of scripts to handle all of the non class
+specific functions needed in a bot while providing a means to easily "plug in" any extra code
+needed for a specific character.
 
 Version 0 - 8.8 Genbot created and developed by GrimJack
 Version 8.8 - ? GrimJack stopped playing [everquest](http://www.everquest.com/) and
