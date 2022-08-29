@@ -1,4 +1,4 @@
-* [To Call out Specific Bots:](https://github.com/XxNeroMortexX/Zenith/wiki#Specific Bots)
+* [To Call out Specific Bots:](https://github.com/XxNeroMortexX/Zenith/wiki#Specific_Bots)
 * [Movement Commands:](https://github.com/XxNeroMortexX/Zenith/wiki#Movement_Commands)
 * [Attack Commands:](https://github.com/XxNeroMortexX/Zenith/wiki#Attack_Commands)
 * [Healer Commands:](https://github.com/XxNeroMortexX/Zenith/wiki#Healer_Commands)
