@@ -45,5 +45,5 @@ Zenith is a Multi Class MQ2 Macro for EverQuest, was Inspired by Original "Genbo
 
 
 
-#Specific_Bots
+# Specific_Bots
 das
