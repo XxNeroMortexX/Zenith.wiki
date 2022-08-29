@@ -10,6 +10,15 @@ Thanks for Using NeroMorte Macro Zenith
 
 Zenith is a Multi Class MQ2 Macro for EverQuest, was Inspired by Original "Genbot", I have re-wrote all Subrountines with new updated MQ2 Base Code.
 
---- Zenith BOT Commands ---
-# Specific_Bots
-das
+-------
+
+<p align="center">
+    <a href="#what-is-danger">What is Danger?</a> &bull;
+    <a href="Vision.md">Vision</a> &bull;
+    <a href="#im-here-to-help-out">Helping Out</a> &bull;
+    <a href="https://danger.systems/guides/creating_your_first_plugin.html">Plugin Development</a>
+</p>
+
+-------
+
+## What is Danger?
