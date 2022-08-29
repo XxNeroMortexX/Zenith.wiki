@@ -13,7 +13,7 @@ Zenith is a Multi Class MQ2 Macro for EverQuest, was Inspired by Original "Genbo
 -------
 
 <p align="center">
-    <a href="#what-is-danger">What is Danger?</a> &bull;
+    <a href="#To-Call-out-Specific-Bots:">Call Specific Bots</a> &bull;
     <a href="../wiki/Vision">Vision</a> &bull;
     <a href="../wiki/Change Log">Change Log</a> &bull;
     <a href="../wiki/Readme">Read Me</a> &bull;
@@ -22,4 +22,4 @@ Zenith is a Multi Class MQ2 Macro for EverQuest, was Inspired by Original "Genbo
 
 -------
 
-## What is Danger?
+# To Call out Specific Bots:
