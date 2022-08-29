@@ -28,13 +28,20 @@ Thanks for Using NeroMorte Macro Zenith
 
 # What is Zenith?
 
-Zenith is a Multi Class MQ2 Macro for EverQuest, was Inspired by Original "Genbot", I have re-wrote all Subrountines with new updated MQ2 2017 Base Code.
+In 2009 I took over the "Genbot Project", made some changes bring it to version 14.4.5, I maintain the Updates and changes up to version v15.0.7 in 2016. I have stopped playing EverQuest for awhile then in 2020 I came back and decided to Completely Rewrite Genbot and Update all the Code with new MQ2 Base Code. I have decided to rename the macro from "Genbot" to "Zenith" only because I have rewritten over 95% of the Code, only left the idea of how Genbot use to work alive. Now Zenith is a Multi Class MQ2 Macro for EverQuest, was Inspired by Original "Genbot", I have re-wrote all Subrountines with new updated MQ2 2017 Base Code.
 
 I have left the same idea of how Commands, Toggles, Shortcuts all work in the code.
 
-* **Smooth Moves** Created and developed by Killians from [EQEMU PEQTGC Server](http://www.projecteq.net/)
+### Included Scripts:
+* **Smooth Moves v2.5** Created and developed by Killians from [EQEMU PEQTGC Server](http://www.projecteq.net/)
    * Records and saves Routes/Waypoints to Ini file.
    * Routes can be recalled later to run you from one place to another automatically.
+
+* **Ninja Advance loot v6.1** by Maskoi in 11/12/2019
+
+* **Wait4Rez v1.4** by A_Druid_00 (originally written by fantum409)
+
+------
 
 ```
 Genbot History:
@@ -50,6 +57,7 @@ Lasher took over the code.
 
 Version ? - 12.34 Lord Giddeon maintained the code.
 Version 12.35 - 13.3 Vexix took over the code.
+Version 14.4.5 NeroMorte took over the code.
 ```
 
 # To Call out Specific Bots:
