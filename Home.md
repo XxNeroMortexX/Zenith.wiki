@@ -15,8 +15,9 @@ Zenith is a Multi Class MQ2 Macro for EverQuest, was Inspired by Original "Genbo
 <p align="center">
     <a href="#what-is-danger">What is Danger?</a> &bull;
     <a href="../wiki/Vision">Vision</a> &bull;
-    <a href="#im-here-to-help-out">Helping Out</a> &bull;
-    <a href="https://danger.systems/guides/creating_your_first_plugin.html">Plugin Development</a>
+    <a href="../wiki/Change Log">Change Log</a> &bull;
+    <a href="../wiki/Readme">Read Me</a> &bull;
+    <a href="https://github.com/XxNeroMortexX/Zenith">Zenith</a>
 </p>
 
 -------
