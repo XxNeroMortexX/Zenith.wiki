@@ -32,8 +32,7 @@ Zenith is a Multi Class MQ2 Macro for EverQuest, was Inspired by Original "Genbo
 
 I have left the same idea of how Commands, Toggles, Shortcuts all work in the code.
 
-Included Scripts from a good Buddie A.K.A from [PEQTGC](http://www.projecteq.net/) Killians Wrote 
-* **Smooth Moves** 
+* **Smooth Moves** Created and developed by Killians from [EQEMU PEQTGC Server](http://www.projecteq.net/)
    * Records and saves Routes/Waypoints to Ini file.
    * Routes can be recalled later to run you from one place to another automatically.
 
