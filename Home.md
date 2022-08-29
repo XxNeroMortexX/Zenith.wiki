@@ -52,9 +52,7 @@ specific functions needed in a bot while providing a means to easily "plug in" a
 needed for a specific character.
 
 Version 0 - 8.8 Genbot created and developed by GrimJack
-Version 8.8 - ? GrimJack stopped playing [everquest](http://www.everquest.com/) and
-Lasher took over the code.
-
+Version 8.8 - ? GrimJack stopped playing Everquest, Lasher took over the code.
 Version ? - 12.34 Lord Giddeon maintained the code.
 Version 12.35 - 13.3 Vexix took over the code.
 Version 13.3 - 15.0.7 NeroMorte took over the code.
