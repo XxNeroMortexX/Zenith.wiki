@@ -57,7 +57,7 @@ Lasher took over the code.
 
 Version ? - 12.34 Lord Giddeon maintained the code.
 Version 12.35 - 13.3 Vexix took over the code.
-Version 14.4.5 NeroMorte took over the code.
+Version 13.3 - 15.0.7 NeroMorte took over the code.
 ```
 
 # To Call out Specific Bots:
