@@ -79,7 +79,7 @@ Version 13.3 - 15.0.7 NeroMorte took over the code.
 <sub>Archetype Classes</sub>
 [<i>Melees|Priests|Casters|Hybirds|Hybrids|PetClass</i>] <b>Command</b>
 
-<sub>Other Types (Group Leaders Only)|(Group Number Replace # with 1-9 see <a href="#GrpLeadersOrder">Below</a>)</sub>
+<sub>Other Types (Group Leaders Only)|(Group Number Replace # with 1-9 <a href="#GrpLeadersOrder">See <b>GrpLeadersOrder</b> Below</a>)</sub>
 [<i>leaders|Group#</i>] <b>Command</b>
 
 </Pre>
