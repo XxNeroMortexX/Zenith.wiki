@@ -60,7 +60,7 @@ Version 13.3 - 15.0.7 NeroMorte took over the code.
 
 <b>Before Any Command to your Bot Add any of the Following in front of the command minus [ | ].</b>
 
-<Pre>
+<Pre style="overflow: hidden;">
 
 [<i>Bots Name</i>] <b>Command</b>
 
