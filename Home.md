@@ -62,19 +62,19 @@ Version 13.3 - 15.0.7 NeroMorte took over the code.
 
 <Pre>
 
-[<u><i>Bots Name</i></u>] <b>Command</b>
+[<i>Bots Name</i>] <b>Command</b>
 
-[<u><i>Berserker|Ber|Monk|Mnk|Rogue|Rog|Warrior|War|Melees</i></u>] Command
+[<i>Berserker|Ber|Monk|Mnk|Rogue|Rog|Warrior|War|Melees</i>] <b>Command</b>
 
-[<u><i>Cleric|Clr|Druid|Dru|Shaman|Shm|Priests</i></u>] Command
+[<i>Cleric|Clr|Druid|Dru|Shaman|Shm|Priests</i>] <b>Command</b>
 
-[<u><i>Enchanter|Enc|Nagician|Mag|Necromancer|Nec|Wizard|Wiz|Casters</i></u>] Command
+[<i>Enchanter|Enc|Nagician|Mag|Necromancer|Nec|Wizard|Wiz|Casters</i>] <b>Command</b>
 
-[<u><i>Bard|Brd|Beastlord|Bst|Paladin|Pal|Ranger|Rng|Shadow Knight|Shd|Hybirds|Hybrids</i></u>] Command
+[<i>Bard|Brd|Beastlord|Bst|Paladin|Pal|Ranger|Rng|Shadow Knight|Shd|Hybirds|Hybrids</i>] <b>Command</b>
 
-[<u><i>Shadow Knight|Shd|Beastlord|Bst|Necromancer|Nec|Enchanter|Enc|Magician|Mag|Druid|Dru|Shaman|Shm</i></u>] Command
+[<i>Shadow Knight|Shd|Beastlord|Bst|Necromancer|Nec|Enchanter|Enc|Magician|Mag|Druid|Dru|Shaman|Shm</i>] <b>Command</b>
 
-[<u><i>Melees|Priests|Casters|Hybirds|PetClass</i></u>] Command
+[<i>Melees|Priests|Casters|Hybirds|Hybrids|PetClass</i>] <b>Command</b>
 
 </Pre>
 
