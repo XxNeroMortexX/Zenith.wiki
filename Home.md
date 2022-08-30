@@ -64,16 +64,19 @@ Version 13.3 - 15.0.7 NeroMorte took over the code.
 
 [<i>Bots Name</i>] <b>Command</b>
 
+<sub>Melee Classes</sub>
 [<i>Berserker|Ber|Monk|Mnk|Rogue|Rog|Warrior|War|Melees</i>] <b>Command</b>
 
+<sub>Priest Classes</sub>
 [<i>Cleric|Clr|Druid|Dru|Shaman|Shm|Priests</i>] <b>Command</b>
 
+<sub>Caster Classes</sub>
 [<i>Enchanter|Enc|Nagician|Mag|Necromancer|Nec|Wizard|Wiz|Casters</i>] <b>Command</b>
 
+<sub>Hybrid Classes</sub>
 [<i>Bard|Brd|Beastlord|Bst|Paladin|Pal|Ranger|Rng|Shadow Knight|Shd|Hybirds|Hybrids</i>] <b>Command</b>
 
-[<i>Shadow Knight|Shd|Beastlord|Bst|Necromancer|Nec|Enchanter|Enc|Magician|Mag|Druid|Dru|Shaman|Shm</i>] <b>Command</b>
-
+<sub>Archetype Classes</sub>
 [<i>Melees|Priests|Casters|Hybirds|Hybrids|PetClass</i>] <b>Command</b>
 
 </Pre>
