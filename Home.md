@@ -85,70 +85,125 @@ Version 13.3 - 15.0.7 NeroMorte took over the code.
 </Pre>
 
 # Ini Comments:
-```ini
+
 [CORE]
-#ClassTypes[Melees/Priests/Casters/Hybirds/Hybrids/PetClass/Group#]=These Setting are for when Call out Specific Bots only.
-#GrpLeadersOrder=When Using [Group#] to Command a Group of Bots, List your group leaders name in order. Spereated by |
-#Masters=List of character names allowed to command your bot. Also allow to add another Bots ini file here E.G; bot_Mortefreddo_Enchancter.ini Seperated by |
-#ChatOut=Determine if Bots will Send Chat into ChatIn. Options: SHOW|HIDE|Settings|Events|Core|Combat|Healer|Spell|Pets|Params|Routines|Update|Ini
-#ChatIn=Changes what channel the bot will use for replying to it's master. Options: EQBC|GUILD|GROUP|SAY|RAID|TELL|IRC|CHANNEL|/ChannelName
-#ListenInChannels=Determines what channel the bot will Listen for Commands from it's master. Options: CHAT,GUILD,GROUP,TELL,SAY,SHOUT,RAID,IRC,EQBC
-#checkname=Toggle(On/Off) if set to true, bot will only respond to commands if the command is preceeded with Bots Name first.
-#IgnGroupList=List of command Spereated by | to Ignore in group chat.
-#dopublic=Toggle(On/Off) if set to true, Bot will Obay Commands from everyone.
-#PublicCommands=List Command(s) you want to be public seperated by |
-#CrossZoneCommands=List Command(s) you want to be able to call across zone lines. seperated by |
-#relaytells=Toggle(On/Off) Bot will Send all Tells into [ChatIn] Channel
-#autobeep=Toggle(On/Off) This will Keep doin System Beeping when you receive a [Tell] untill autobeep off Command Given.
-#movetomode=Allows you to change the way bot moves. 1 = Moveutils, 2 = Nav, 3 = AdvPath
-#followmode=Allows you to change the way bot follows. 1 = Moveutils, 2 = Nav, 3 = AdvPath
-#autofollow=Bot Auto Follow [autofollowTarget] automatically after any current Commands Pending is done.
-#autofollowTarget=This is the Target Bot will Auto Follow when autofollow=ON
-#FollowLeash(Min|Max)=Bot Distance Check for autofollow. Might Remove This
-#bottracker=Bot will Track other Bots Lost, Not in Zone.
-#BotTrackerDistance=The Distance Bots have to be before it will Start tracking others.
-#DebugList=This is to have Macro Show Debug information. To Locate problems Options: None|ALL|Core|Main|Shortcuts|Subrountine Name
-#ControlPass=If anyone sends your Bot This Keyword they will be added to Masters List Temporary, Allowed Full Control over you.
-#factionhits=Bots will Display what Faction hits they Received in ChatIn Channel. 
-#autoaaexp=Bot will Auto Change AA Percent based on Current XP/Level. E.G; Check IF (Level < 70 || Level == 70 && XP < 80 Set AA 0) || (Level == 70 && XP > 97 Set AA 100)
-#autoleaderaa=This will make sure your Leadership AAs are always ON.
-#reportexp=This will have bots Report to ChatIn Channel when they Receive XP.
-#HUDBotTrackerGrp1-3=List of character names to Track in MQ2Hud. Seperated by |
-#spawnlist=
-#autorelog=This will Force Bot to Automatically Log back into game when they LD/Crash to Character Select Screen.
-[COMBAT]
-#autobehind=Forces the bot to always get behind target on assist.
-#autoengage=The bot will use (MQ2MoveUtils) to stick to assist target.
-#autosnap=Forces the bot to always Face the Target.
-#raidevade=Forces the bot to turn attack off if they are hit.
-#MaxTargetRange=Max Range Bots will Assist at.
-#melee=This will turn Bot Melee on automatically. When in Combat.
-#archery=This will turn Bot Archery autofire on automatically. When in Combat.
-#MeleeRange=This is Bots Melee Distance from Target bot will Assist at.
-#ArcheryRange=This is Bots Archery Distance from Target bot will Assist at. Minimum Setting=34
-#AutoArrowType=NOT WORKING ATM.
-#autodistance=Forces the Bot to Set Combat Distance Depending on Targets MaxRangeTo Value.
-#pvpmode=Allows Bot to be able to Attack PC Players/Pets
-#autostand=Forces Bot to Standup Automatically if Sitting or Feign only when in Combat.
-#defend=Bot will Automatically Attack Back if hit by a NPC.
-#enrage=Forces Bot to turn attack off if Target Enrages, Turns Attack back on after Enrage Done Automatically.
-#MainAssist=Bot uses this Target as Assist Target when you call Command (Assist) without any Params.
-#GuardRadius=The Distance Around Bot that he will Automatically Attack Targets.
-#ProtectRadius=The Distance bot will Check from Protect Targets.
-#guard=This will make Bot Guard a Certian Area for NPCs
-#GuardXTar=
-#GuardMA=
-#protect=This will make Bot Protect Names on ProtectionList.
-#puller=This will allow you to pull Trgets When Guard is on, Guard will only Automatically Take over when within 1/3 Distance from Guard Location.
-#ProtectionList=This is a List of Bots to Automatically Protect when they get Attacked.
-#NeverKill=List of NPCs Bots will never Attack.
-#Guard_Protect_Alert=The numbers of times to Beep when Monster Attacks ProtectList or Near Guard Location. Ex. 3
-#autotarget=This Will Allow you to Switch Target in middle of Combat.
-#autotargetclear=
-#manualmode=This will Stop Bot from Automatically Turning Melee/Archery/Casting ON
-
-```
-
+#### ClassTypes: [Melees/Priests/Casters/Hybirds/Hybrids/PetClass/Group#]
+  > * These Setting are for when Call out Specific Bots only.
+#### GrpLeadersOrder
+  > * When Using [Group#] to Command a Group of Bots, List your group leaders name in order. Spereated by |
+#### Masters
+  > * List of character names allowed to command your bot. Also allow to add another Bots ini file here E.G; bot_Mortefreddo_Enchancter.ini Seperated by |
+#### ChatOut
+  > * Determine if Bots will Send Chat into ChatIn. Options: SHOW|HIDE|Settings|Events|Core|Combat|Healer|Spell|Pets|Params|Routines|Update|Ini
+#### ChatIn
+  > * Changes what channel the bot will use for replying to it's master. Options: EQBC|GUILD|GROUP|SAY|RAID|TELL|IRC|CHANNEL|/ChannelName
+#### ListenInChannels
+  > * Determines what channel the bot will Listen for Commands from it's master. Options: CHAT,GUILD,GROUP,TELL,SAY,SHOUT,RAID,IRC,EQBC
+#### checkname
+  > * Toggle(On/Off) if set to true, bot will only respond to commands if the command is preceeded with Bots Name first.
+#### IgnGroupList
+  > * List of command Spereated by | to Ignore in group chat.
+#### dopublic
+  > * Toggle(On/Off) if set to true, Bot will Obay Commands from everyone.
+#### PublicCommands
+  > * List Command(s) you want to be public seperated by |
+#### CrossZoneCommands
+  > * List Command(s) you want to be able to call across zone lines. seperated by |
+#### relaytells
+  > * Toggle(On/Off) Bot will Send all Tells into [ChatIn] Channel
+#### autobeep
+  > * Toggle(On/Off) This will Keep doin System Beeping when you receive a [Tell] untill autobeep off Command Given.
+#### movetomode
+  > * Allows you to change the way bot moves. 1  =  Moveutils, 2  =  Nav, 3  =  AdvPath
+#### followmode
+  > * Allows you to change the way bot follows. 1  =  Moveutils, 2  =  Nav, 3  =  AdvPath
+#### autofollow
+  > * Bot Auto Follow [autofollowTarget] automatically after any current Commands Pending is done.
+#### autofollowTarget
+  > * This is the Target Bot will Auto Follow when autofollow = ON
+#### FollowLeash(Min|Max)
+  > * Bot Distance Check for autofollow. Might Remove This
+#### bottracker
+  > * Bot will Track other Bots Lost, Not in Zone.
+#### BotTrackerDistance
+  > * The Distance Bots have to be before it will Start tracking others.
+#### DebugList
+  > * This is to have Macro Show Debug information. To Locate problems Options: None|ALL|Core|Main|Shortcuts|Subrountine Name
+#### ControlPass
+  > * If anyone sends your Bot This Keyword they will be added to Masters List Temporary, Allowed Full Control over you.
+#### factionhits
+  > * Bots will Display what Faction hits they Received in ChatIn Channel. 
+#### autoaaexp
+  > * Bot will Auto Change AA Percent based on Current XP/Level. E.G; Check IF (Level < 70 || Level == 70 && XP < 80 Set AA 0) || (Level == 70 && XP > 97 Set AA 100)
+#### autoleaderaa
+  > * This will make sure your Leadership AAs are always ON.
+#### reportexp
+  > * This will have bots Report to ChatIn Channel when they Receive XP.
+#### HUDBotTrackerGrp1-3
+  > * List of character names to Track in MQ2Hud. Seperated by |
+#### spawnlist
+  > * 
+#### autorelog
+  > * This will Force Bot to Automatically Log back into game when they LD/Crash to Character Select Screen.
+#### COMBAT]
+#### autobehind
+  > * Forces the bot to always get behind target on assist.
+#### autoengage
+  > * The bot will use (MQ2MoveUtils) to stick to assist target.
+#### autosnap
+  > * Forces the bot to always Face the Target.
+#### raidevade
+  > * Forces the bot to turn attack off if they are hit.
+#### MaxTargetRange
+  > * Max Range Bots will Assist at.
+#### melee
+  > * This will turn Bot Melee on automatically. When in Combat.
+#### archery
+  > * This will turn Bot Archery autofire on automatically. When in Combat.
+#### MeleeRange
+  > * This is Bots Melee Distance from Target bot will Assist at.
+#### ArcheryRange
+  > * This is Bots Archery Distance from Target bot will Assist at. Minimum Setting = 34
+#### AutoArrowType
+  > * NOT WORKING ATM.
+#### autodistance
+  > * Forces the Bot to Set Combat Distance Depending on Targets MaxRangeTo Value.
+#### pvpmode
+  > * Allows Bot to be able to Attack PC Players/Pets
+#### autostand
+  > * Forces Bot to Standup Automatically if Sitting or Feign only when in Combat.
+#### defend
+  > * Bot will Automatically Attack Back if hit by a NPC.
+#### enrage
+  > * Forces Bot to turn attack off if Target Enrages, Turns Attack back on after Enrage Done Automatically.
+#### MainAssist
+  > * Bot uses this Target as Assist Target when you call Command (Assist) without any Params.
+#### GuardRadius
+  > * The Distance Around Bot that he will Automatically Attack Targets.
+#### ProtectRadius
+  > * The Distance bot will Check from Protect Targets.
+#### guard
+  > * This will make Bot Guard a Certian Area for NPCs
+#### GuardXTar
+  > * 
+#### GuardMA
+  > * 
+#### protect
+  > * This will make Bot Protect Names on ProtectionList.
+#### puller
+  > * This will allow you to pull Trgets When Guard is on, Guard will only Automatically Take over when within 1/3 Distance from Guard Location.
+#### ProtectionList
+  > * This is a List of Bots to Automatically Protect when they get Attacked.
+#### NeverKill
+  > * List of NPCs Bots will never Attack.
+#### Guard_Protect_Alert
+  > * The numbers of times to Beep when Monster Attacks ProtectList or Near Guard Location. Ex. 3
+#### autotarget
+  > * This Will Allow you to Switch Target in middle of Combat.
+#### autotargetclear
+  > * 
+#### manualmode
+  > * This will Stop Bot from Automatically Turning Melee/Archery/Casting ON
 # Movement Commands:
 
 # Attack Commands:
