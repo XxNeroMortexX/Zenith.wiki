@@ -219,7 +219,7 @@ Version 13.3 - 15.0.7 NeroMorte took over the code.
 #### Stand > * Commands bot to Stand
 #### Stay > * Commands bot to stop following, Clear Queued Events, Pet stop & Pet hold, Guard on if autoguard Set.
 #### Stop > * Commands bot to stop following, Clear Combat Target, Stops Twitch, Clears WatchTarget, Clears Anchors, Stop Bard Twist, Clear Queued Events,  Pet stop, Dismount, Turn Attack off, Guard off if autoguard Set.
-#### Follow > * Follow <Target Optional [Me|Target]> Commands bot to Follow <[Me|Target]> As long as They are less then 250 Distance.
+#### Follow > Follow <Target Optional [Me|Target]> * Commands bot to Follow <[Me|Target]> As long as They are less then 250 Distance.
 #### MoveTo
  > * MoveTo <Target Optional [Me|Target] NPC> Commands bot to move to <[Me|Target] NPC> Location. Add Option NPC if target is a NPC.
 #### Moveup > * Moveup <Distance in Fifths> Commands bot to Move Forward the Set Distance.
