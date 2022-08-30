@@ -60,7 +60,7 @@ Version 13.3 - 15.0.7 NeroMorte took over the code.
 
 <b>Before Any Command to your Bot Add any of the Following in front of the command minus [ | ].</b>
 
-<Pre style="overflow: hidden;">
+<Pre>
 
 [<i>Bots Name</i>] <b>Command</b>
 
@@ -86,7 +86,10 @@ Version 13.3 - 15.0.7 NeroMorte took over the code.
 
 # Ini Comments:
 
-[CORE]
+<Pre>
+<b>[CORE]</b>
+</pre>
+
 #### ClassTypes
   > * These Setting are for when Call out Specific Bots only.
 #### GrpLeadersOrder
@@ -145,7 +148,11 @@ Version 13.3 - 15.0.7 NeroMorte took over the code.
   > * 
 #### autorelog
   > * This will Force Bot to Automatically Log back into game when they LD/Crash to Character Select Screen.
-#### COMBAT]
+
+<Pre>
+<b>[COMBAT]</b>
+</pre>
+
 #### autobehind
   > * Forces the bot to always get behind target on assist.
 #### autoengage
