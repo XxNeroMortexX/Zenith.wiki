@@ -18,9 +18,7 @@ Thanks for Using NeroMorte Macro Zenith
     <a href="#buff-commands">Bot Buff</a> &bull;
     <a href="#misc-commands">Bot Misc</a> &bull;
     <a href="#travel-commands">Bot Travel</a> &bull;
-    <a href="../wiki/Vision">Vision</a> &bull;
-    <a href="../wiki/Change Log">Change Log</a> &bull;
-    <a href="../wiki/Readme">Read Me</a> &bull;
+    <a href="../wiki/attack">attack</a> &bull;
     <a href="https://github.com/XxNeroMortexX/Zenith/archive/refs/heads/main.zip">Download Zenith</a>
 </p>
 
