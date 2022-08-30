@@ -221,7 +221,7 @@ Version 13.3 - 15.0.7 NeroMorte took over the code.
 #### Stop > * Commands bot to stop following, Clear Combat Target, Stops Twitch, Clears WatchTarget, Clears Anchors, Stop Bard Twist, Clear Queued Events,  Pet stop, Dismount, Turn Attack off, Guard off if autoguard Set.
 #### Follow > * Follow <Target Optional [Me|Target]> Commands bot to Follow <[Me|Target]> As long as They are less then 250 Distance.
 #### MoveTo
- > * MoveTo <Target Optional [Me|Target|Y X Z><Optional Dist> Commands bot to move to <[Me|Target] NPC> Location. Add Option NPC if target is a NPC.
+ > * MoveTo <Target Optional [Me|Target|Y X Z><Optional Dist> Commands bot to move to Target/Location given.
 #### Moveup > * Moveup <Distance in Fifths> Commands bot to Move Forward the Set Distance.
 #### Jump > * Commands bot to Press Forward key and Jump.
 #### Anchor > * Anchor <ON|OFF> Commands bot to Set [X,Y,Z] Location, if Attacking/Moving once done Automatically goto Anchor Location.
