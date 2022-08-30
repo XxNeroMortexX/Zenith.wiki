@@ -1,4 +1,4 @@
-**Zenith Bot** 
+**Zenith v1.0.0 Bot** 
 -----------------------------------------------------------------
 
 Thanks for Using NeroMorte Macro Zenith  
