@@ -1,3 +1,5 @@
+## Table of Contents
+
 * [To Call out Specific Bots:](https://github.com/XxNeroMortexX/Zenith/wiki#to-call-out-specific-bots)
 * [Movement Commands:](https://github.com/XxNeroMortexX/Zenith/wiki#movement-commands)
 * [Attack Commands:](https://github.com/XxNeroMortexX/Zenith/wiki#attack-commands)
