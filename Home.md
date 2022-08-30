@@ -219,11 +219,11 @@ Version 13.3 - 15.0.7 NeroMorte took over the code.
 #### Stand > * Commands bot to Stand
 #### Stay > * Commands bot to stop following, Clear Queued Events, Pet stop & Pet hold, Guard on if autoguard Set.
 #### Stop > * Commands bot to stop following, Clear Combat Target, Stops Twitch, Clears WatchTarget, Clears Anchors, Stop Bard Twist, Clear Queued Events,  Pet stop, Dismount, Turn Attack off, Guard off if autoguard Set.
-#### Follow # <Target Optional [Me|Target]> > * Commands bot to Follow <[Me|Target]> As long as They are less then 250 Distance.
-#### MoveTo # <Target Optional [Me|Target] NPC>- Commands bot to move to <[Me|Target] NPC> Location. Add Option NPC if target is a NPC.
+#### Follow <Target Optional [Me|Target]> > * Commands bot to Follow <[Me|Target]> As long as They are less then 250 Distance.
+#### MoveTo <Target Optional [Me|Target] NPC>- Commands bot to move to <[Me|Target] NPC> Location. Add Option NPC if target is a NPC.
 #### Moveup <Distance in Fifths> > * Commands bot to Move Forward the Set Distance.
 #### Jump > * Commands bot to Press Forward key and Jump.
-#### Anchor # <ON|OFF> > * Commands bot to Set [X,Y,Z] Location, if Attacking/Moving once done Automatically goto Anchor Location.
+#### Anchor <ON|OFF> > * Commands bot to Set [X,Y,Z] Location, if Attacking/Moving once done Automatically goto Anchor Location.
 #### Mount > * Commands bot to Cast Any Mount in [Bags/Ammo], If mounted will Dismount Automatically otherwise will Get on Mount.
 #### Zone > * Commands bot to goto ur X,Y,Z Location Face same Direction you are and Keypress FORWARD till Zoned.
 #### Clickit <Optional NoZone> > * Commands bot to goto ur X,Y,Z Location Face same Direction you are and Try Click Object.
