@@ -58,6 +58,26 @@ Version 13.3 - 15.0.7 NeroMorte took over the code.
 
 # To Call out Specific Bots:
 
+<b>Before Any Command to your Bot Add any of the Following in front of the command minus [ | ].</b>
+
+<Pre>
+
+[<u><i>Bots Name</i></u>] <b>Command</b>
+
+[<u><i>Berserker|Ber|Monk|Mnk|Rogue|Rog|Warrior|War|Melees</i></u>] Command
+
+[<u><i>Cleric|Clr|Druid|Dru|Shaman|Shm|Priests</i></u>] Command
+
+[<u><i>Enchanter|Enc|Nagician|Mag|Necromancer|Nec|Wizard|Wiz|Casters</i></u>] Command
+
+[<u><i>Bard|Brd|Beastlord|Bst|Paladin|Pal|Ranger|Rng|Shadow Knight|Shd|Hybirds|Hybrids</i></u>] Command
+
+[<u><i>Shadow Knight|Shd|Beastlord|Bst|Necromancer|Nec|Enchanter|Enc|Magician|Mag|Druid|Dru|Shaman|Shm</i></u>] Command
+
+[<u><i>Melees|Priests|Casters|Hybirds|PetClass</i></u>] Command
+
+</Pre>
+
 # Movement Commands:
 
 # Attack Commands:
