@@ -79,6 +79,9 @@ Version 13.3 - 15.0.7 NeroMorte took over the code.
 <sub>Archetype Classes</sub>
 [<i>Melees|Priests|Casters|Hybirds|Hybrids|PetClass</i>] <b>Command</b>
 
+<sub>Misc</sub>
+[<i>leaders|Group#</i>] <b>Command</b>
+
 </Pre>
 
 # Movement Commands:
