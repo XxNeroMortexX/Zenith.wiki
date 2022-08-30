@@ -87,7 +87,7 @@ Version 13.3 - 15.0.7 NeroMorte took over the code.
 # Ini Comments:
 
 [CORE]
-#### ClassTypes: [Melees/Priests/Casters/Hybirds/Hybrids/PetClass/Group#]
+#### ClassTypes
   > * These Setting are for when Call out Specific Bots only.
 #### GrpLeadersOrder
   > * When Using [Group#] to Command a Group of Bots, List your group leaders name in order. Spereated by |
